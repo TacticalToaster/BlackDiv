@@ -1,0 +1,91 @@
+{
+  "appearance": {
+    "body": {
+      "6adccb718e47629be8252561": 1, // Velocity Rugby - MC Black
+      "6acff1a8ad32979d4d667700": 1, // Brandit Windbreaker - M90 Night 
+      "6acfd4c6c3a8f581b46676fc": 1, // Brandit Windbreaker - Blue
+      "6acedccc0e9adb88d47eb411": 1 // AEM01 jacket - MC Black
+    }
+  },
+  "chances": {
+    "equipmentMods": {
+      "mod_nvg": 100,
+      "helmet_top": 100,
+      "helmet_back": 100,
+      "helmet_ears": 100,
+      "Front_plate": 100,
+      "Back_plate": 100,
+      "Soft_armor_front": 100,
+      "Soft_armor_back": 100,
+      "mod_equipment_000": 100,
+      "mod_cover": 80,
+      "mod_equipment_002": 50,
+      "Helmet_top": 100,
+      "Helmet_back": 100,
+      "Soft_armor_left": 100,
+      "soft_armor_right": 100
+    }
+  },
+  "inventory": {
+    "equipment": {
+      "TacticalVest": {
+        "6a1f343a0dd59223dd9ff57d": 2, // CAG JPC BD
+        "6ac13ad1b14916ebca750d16": 1 // CAG AVS BD
+      },
+      "Headwear": {
+        "6acac46d054706956ab5be30": 2, // OPS-CORE SENTRY XP BLK
+        "6a304d8f2e80b27b3547da3d": 1, // TW RIFLETECH BLK
+        "69d58f2731285d616cf815b5": 4, // MSA GALLET TC 500
+        "697e3ac6cd228eab70411c78": 3, // OPS-CORE FAST SF HC
+        "69557794e5a97ebffec5cca7": 2 // OPS-CORE FAST XP
+      }
+    },
+    "mods": {
+      // CHEST RIGS (TacticalVest)
+      "6a1f343a0dd59223dd9ff57d": { // JPC BD
+        "Groin": [ "69578fd565218682c87d8628" ],
+        "Front_plate": [ "655746010177119f4a097ff7" ],
+        "Back_plate": [ "655746010177119f4a097ff7" ],
+        "Left_side_plate": [ "6557458f83942d705f0c4962" ],
+        "Right_side_plate": [ "6557458f83942d705f0c4962" ]
+      },
+      "6ac13ad1b14916ebca750d16": { // AVS BD
+        "Soft_armor_front": [ "6570e83223c1f638ef0b0ede" ],
+        "Soft_armor_back": [ "6570e87c23c1f638ef0b0ee2" ],
+        "Front_plate": [ "656fafe3498d1b7e3e071da4" ],
+        "Back_plate": [ "656fafe3498d1b7e3e071da4" ]
+      },
+      // HEADWEAR
+      "6acac46d054706956ab5be30": { // OPS-CORE SENTRY BLK
+        "Helmet_top": ["695573f047936dde03d8e2ab"],
+        "Helmet_back": ["6955743c3cc456ac9fd8e2ac"],
+        "Helmet_ears": ["6acac9c8ddd36d1bc0b5be47"],
+        "mod_cover": ["6acaf352206e675667b5be58", "6acaf1df4e867f0a60b5be51"],
+        "mod_nvg": ["5c0558060db834001b735271", "689b8883b49f27df1c0873f8", "689dbded6c7e684817080c29", "5a16b8a9fcdbcb00165aa6ca"]
+      },
+      "6a304d8f2e80b27b3547da3d": { // TW RIFLETECH
+        "Helmet_top": ["6a30647d65d28228b247da43"],
+        "Helmet_back": ["6a306477339ba897cc47da42"],
+        "mod_nvg": ["5c0558060db834001b735271", "689b8883b49f27df1c0873f8", "689dbded6c7e684817080c29", "5a16b8a9fcdbcb00165aa6ca"]
+      },
+      "69d58f2731285d616cf815b5": { // MSA GALLET TC-500
+        "Helmet_top": ["657f9c78ada5fadd1f07a58d"],
+        "Helmet_back": ["657f9cb587e11c61f70bfaca"],
+        "mod_nvg": ["5c0558060db834001b735271", "689b8883b49f27df1c0873f8", "689dbded6c7e684817080c29", "5a16b8a9fcdbcb00165aa6ca"]
+      },
+      "697e3ac6cd228eab70411c78": { // OPS-CORE FAST SF HC
+        "Helmet_top": ["697e3c819edfc22e06411c81"],
+        "Helmet_back": ["697e3c378ece32211d411c80"],
+        "mod_equipment_000": ["697e37feb6af1bab60411c74"],
+        "mod_nvg": ["5c0558060db834001b735271", "689b8883b49f27df1c0873f8", "689dbded6c7e684817080c29", "5a16b8a9fcdbcb00165aa6ca"]
+      },
+      "69557794e5a97ebffec5cca7": { // OPS-CORE FAST XP
+        "Helmet_top": ["695573f047936dde03d8e2ab"],
+        "Helmet_back": ["6955743c3cc456ac9fd8e2ac"],
+        "mod_equipment_000": ["6955a797ea9f2f0f0bc5ccb2"],
+        "mod_equipment_002": ["5c0e66e2d174af02a96252f4"],
+        "mod_nvg": ["5c0558060db834001b735271", "689b8883b49f27df1c0873f8", "689dbded6c7e684817080c29", "5a16b8a9fcdbcb00165aa6ca"]
+      }
+    }
+  }
+}

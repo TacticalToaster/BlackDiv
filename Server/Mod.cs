@@ -105,6 +105,12 @@ public class BlackDivServer(
             await commonLib.CustomBotLoadoutService.CreateCustomBotLoadouts(assembly,
                 Path.Join("db", "ModBotLoadouts", "Armory"));
         }
+        
+        if (modList.Any(mod => mod.ModMetadata.ModGuid == "com.wtt.cag")) // Read for WTT-CAG (com.wtt.cag) - ProbablyEukyre
+        {
+            await commonLib.CustomBotLoadoutService.CreateCustomBotLoadouts(assembly,
+                Path.Join("db", "ModBotLoadouts", "CAG"));
+        }
 
         if (modList.Any(mod => mod.ModMetadata.ModGuid == "com.manimal.csgas"))
         {
