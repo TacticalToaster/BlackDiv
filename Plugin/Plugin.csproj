@@ -1,14 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
-    <AssemblyName>BlackDiv</AssemblyName>
-    <Description>Plugin for BlackDiv.</Description>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <LangVersion>latest</LangVersion>
-	<Configurations>Debug;Release</Configurations>
-	<RootNamespace>BlackDiv</RootNamespace>
-  </PropertyGroup>
+    <PropertyGroup>
+        <TargetFramework>netstandard2.1</TargetFramework>
+        <AssemblyName>BlackDiv</AssemblyName>
+        <Description>Plugin for BlackDiv.</Description>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <LangVersion>latest</LangVersion>
+        <Configurations>Debug;Release</Configurations>
+        <RootNamespace>BlackDiv</RootNamespace>
+        <PackageId>BlackDiv.Plugin</PackageId>
+    </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\Prepatch\Prepatch.csproj" />
