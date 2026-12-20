@@ -71,6 +71,7 @@
       "69d58f2731285d616cf815b5": { // MSA GALLET TC-500
         "Helmet_top": ["657f9c78ada5fadd1f07a58d"],
         "Helmet_back": ["657f9cb587e11c61f70bfaca"],
+        "Helmet_ears": ["69d591ddfc9f661295f815bb"],
         "mod_nvg": ["5c0558060db834001b735271", "689b8883b49f27df1c0873f8", "689dbded6c7e684817080c29", "5a16b8a9fcdbcb00165aa6ca"]
       },
       "697e3ac6cd228eab70411c78": { // OPS-CORE FAST SF HC
